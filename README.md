@@ -16,6 +16,11 @@ This project focuses on building deep learning models capable of detecting and c
 - Deploy a web interface for real-time DR/heart disease risk prediction.
 
 ---
+## Project Workflow
+
+The following diagram shows the complete flow of the project from data acquisition to prediction output:
+<img width="572" height="696" alt="image" src="https://github.com/user-attachments/assets/22206a3e-c1db-4586-955d-f9f67efe1bbf" />
+
 
 ## Dataset Description
 
