@@ -41,7 +41,21 @@ yolov8/
 │ └── labels/
 └── data.yaml
 
+## Technologies Used
+
+- Python  
+- PyTorch  
+- YOLOv5 & YOLOv8 (Ultralytics)  
+- Roboflow  
+- Flask  
+- OpenCV  
+- Pandas, NumPy, Matplotlib  
+
 ---
+
+## Author
+
+> GitHub: [https://github.com/riteshpp05/heart-disease-retina-detection](https://github.com/riteshpp05/heart-disease-retina-detection)
 
 ## Model Training
 
@@ -52,3 +66,6 @@ Both YOLOv5 and YOLOv8 pretrained models were fine-tuned on the dataset using th
 -  AMP (Automatic Mixed Precision) for faster training
 -  Validation on 823 images
 
+## Author
+
+> GitHub: [https://github.com/riteshpp05/heart-disease-retina-detection](https://github.com/riteshpp05/heart-disease-retina-detection)
